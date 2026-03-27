@@ -1,13 +1,18 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentis-memory-marketplace",
+  "description": "Agentis Memory plugins for Claude Code",
+  "owner": {
+    "name": "Agentis Memory",
+    "email": "scrobot91@gmail.com"
+  },
   "plugins": [
     {
       "name": "agentis-memory",
-      "version": "0.1.0",
       "description": "Semantic working memory for AI agents — save facts and search by meaning via Redis-compatible protocol",
-      "source": {
-        "type": "git",
-        "url": "https://github.com/scrobot/agentis-memory-plugin.git"
-      }
+      "category": "productivity",
+      "source": ".",
+      "homepage": "https://github.com/scrobot/agentis-memory"
     }
   ]
 }
