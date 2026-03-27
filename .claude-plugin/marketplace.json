@@ -11,7 +11,10 @@
       "name": "agentis-memory",
       "description": "Semantic working memory for AI agents — save facts and search by meaning via Redis-compatible protocol",
       "category": "productivity",
-      "source": ".",
+      "source": {
+        "source": "github",
+        "repo": "scrobot/agentis-memory-plugin"
+      },
       "homepage": "https://github.com/scrobot/agentis-memory"
     }
   ]
